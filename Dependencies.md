@@ -1,2 +1,1 @@
-### Important
-You can face issues when you do not import the library ```Hydra.Core.Mediator``` to the project that you have your commands and events handlers. It means that if you do not create a reference to this library, your command can be called more than one time (because it throw an error when try to resolve the mediator event. To avoid any risk, just import this library and it will be resolved.
+ 
